@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -167,7 +168,7 @@ PluginComponent {
                 }
             }
 
-            DankIcon {
+            DIcon {
                 name: "videocam"
                 size: root.iconSize
                 color: root.barIconColor
@@ -227,7 +228,7 @@ PluginComponent {
                 }
             }
 
-            DankIcon {
+            DIcon {
                 name: "videocam"
                 size: root.iconSize
                 color: root.barIconColor
@@ -369,7 +370,7 @@ PluginComponent {
                                     }
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: "stop"
                                     size: Theme.iconSizeSmall
@@ -383,7 +384,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: camCard.live ? "videocam" : "videocam_off"
                                 size: Theme.iconSizeLarge
                                 color: camCard.live ? Theme.primary : (cardMouse.containsMouse ? Theme.primary : Theme.surfaceVariantText)

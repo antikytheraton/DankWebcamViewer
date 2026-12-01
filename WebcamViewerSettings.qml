@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 // ---------------------------------------------------------------------------
 // WebcamViewerSettings.qml
@@ -146,7 +147,7 @@ PluginSettings {
                             root.updateCamera(camEntry.index, "enabled", !current);
                         }
 
-                        DankIcon {
+                        DIcon {
                             anchors.fill: parent
                             name: root.cameraList[camEntry.index]?.enabled !== false ? "toggle_on" : "toggle_off"
                             color: root.cameraList[camEntry.index]?.enabled !== false ? Theme.primary : Theme.outlineVariant
@@ -160,7 +161,7 @@ PluginSettings {
                         cursorShape: Qt.PointingHandCursor
                         onClicked: root.removeCamera(camEntry.index)
 
-                        DankIcon {
+                        DIcon {
                             anchors.fill: parent
                             name: "delete"
                             color: Theme.error
@@ -259,7 +260,7 @@ PluginSettings {
             anchors.centerIn: parent
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "add_circle"
                 size: Theme.iconSize
                 color: Theme.primary
